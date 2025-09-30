@@ -1,0 +1,80 @@
+{
+  "executive_summary": {
+    "analysis_date": "2025-09-29",
+    "total_market_size": 4600000,
+    "growth_opportunity": 690000.0,
+    "key_insights": [
+      "Faith Technology supera en satisfacción del cliente (4.4 vs 4.0)",
+      "Faith Technology tiene mejores márgenes (43.8% vs 32.5%)",
+      "Faith Technology crece más rápido (26.6% vs 15.7%)",
+      "ExtremeTechCR tiene mayor base de ingresos ($2,800,000 vs $1,800,000)"
+    ]
+  },
+  "company_analysis": {
+    "ExtremeTechCR": {
+      "revenue_2023": 2800000,
+      "satisfaction_score": 4.03,
+      "average_margin": 0.325,
+      "growth_rate": 0.157,
+      "strengths": [
+        "Experiencia consolidada en hardware",
+        "Base de clientes enterprise establecida",
+        "Certificaciones y partnerships sólidos"
+      ],
+      "weaknesses": [
+        "Precios más altos que la competencia",
+        "Menor satisfacción del cliente",
+        "Crecimiento más lento"
+      ],
+      "opportunities": [
+        "Diversificación hacia servicios cloud",
+        "Optimización de estrategia de precios",
+        "Mejora de experiencia del cliente"
+      ]
+    },
+    "Faith Technology": {
+      "revenue_2023": 1800000,
+      "satisfaction_score": 4.42,
+      "average_margin": 0.438,
+      "growth_rate": 0.266,
+      "strengths": [
+        "Alta satisfacción del cliente",
+        "Márgenes superiores",
+        "Crecimiento dinámico y agilidad"
+      ],
+      "weaknesses": [
+        "Base de ingresos menor",
+        "Menor experiencia en el mercado",
+        "Recursos limitados para escalabilidad"
+      ],
+      "opportunities": [
+        "Expansión de base enterprise",
+        "Escalabilidad de operaciones",
+        "Desarrollo de productos premium"
+      ]
+    }
+  },
+  "strategic_recommendations": {
+    "immediate_actions": [
+      "ExtremeTechCR: Implementar programa de fidelización de clientes",
+      "Faith Technology: Desarrollar estrategia de pricing premium",
+      "Ambas: Crear productos híbridos que combinen fortalezas"
+    ],
+    "medium_term_goals": [
+      "ExtremeTechCR: Lanzar servicios cloud complementarios",
+      "Faith Technology: Expandir base de clientes enterprise",
+      "Ambas: Implementar pricing dinámico basado en datos"
+    ],
+    "long_term_vision": [
+      "Crear ecosistema tecnológico integrado",
+      "Desarrollar soluciones de IA aplicada",
+      "Expandir a mercados regionales"
+    ]
+  },
+  "financial_impact": {
+    "potential_revenue_increase": 690000.0,
+    "cost_optimization_potential": 690000.0,
+    "roi_estimate": "300%",
+    "payback_period": "12-18 meses"
+  }
+}

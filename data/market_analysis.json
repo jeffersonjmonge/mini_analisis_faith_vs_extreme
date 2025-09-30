@@ -1,0 +1,57 @@
+{
+  "total_market_size_2023": 15000000,
+  "market_growth_rate": 0.12,
+  "key_trends": [
+    "Adopción acelerada de soluciones cloud",
+    "Demanda creciente de ciberseguridad",
+    "Automatización de procesos empresariales",
+    "Transformación digital en PYMES",
+    "Inteligencia artificial aplicada"
+  ],
+  "competitive_landscape": {
+    "ExtremeTechCR": {
+      "strengths": [
+        "Experiencia en hardware",
+        "Relaciones B2B sólidas",
+        "Certificaciones"
+      ],
+      "weaknesses": [
+        "Precios altos",
+        "Innovación limitada",
+        "Dependencia de proveedores"
+      ],
+      "opportunities": [
+        "Expansión regional",
+        "Servicios cloud",
+        "Consultoría digital"
+      ],
+      "threats": [
+        "Competencia de precios",
+        "Cambio tecnológico",
+        "Nuevos entrantes"
+      ]
+    },
+    "Faith Technology": {
+      "strengths": [
+        "Innovación tecnológica",
+        "Precios competitivos",
+        "Agilidad"
+      ],
+      "weaknesses": [
+        "Menor experiencia",
+        "Recursos limitados",
+        "Marca menos conocida"
+      ],
+      "opportunities": [
+        "Crecimiento del mercado",
+        "Partnerships",
+        "Expansión de servicios"
+      ],
+      "threats": [
+        "Competencia establecida",
+        "Escalabilidad",
+        "Retención de talento"
+      ]
+    }
+  }
+}

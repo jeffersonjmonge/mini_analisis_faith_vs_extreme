@@ -1,0 +1,21 @@
+company,product_name,category,price_usd,margin,demand_level,revenue_2023,growth_rate,customer_rating
+ExtremeTechCR,Servidor Dell PowerEdge R750,Hardware,8500,0.25,Alto,1292000,0.2093085973720466,3.9467478318929308
+ExtremeTechCR,Switch Cisco Catalyst 2960,Redes,1200,0.3,Alto,145200,0.1697316968394073,3.924814912353949
+ExtremeTechCR,Firewall Fortinet FortiGate,Seguridad,3500,0.28,Medio,434000,0.14184977839317342,4.066966888911217
+ExtremeTechCR,Licencias Microsoft Office 365,Software,15,0.2,Alto,2295,0.1916145155592091,3.8164675954366416
+ExtremeTechCR,Servicio de Consultoría IT,Servicios,120,0.6,Medio,6120,0.19439975445336494,4.5508421672126
+ExtremeTechCR,Workstation Dell Precision,Hardware,4500,0.22,Medio,805500,0.08636499344142012,3.946723607882747
+ExtremeTechCR,Router Cisco ISR 4331,Redes,2800,0.32,Bajo,299600,0.15495128632644756,4.1455560149136925
+ExtremeTechCR,Antivirus Enterprise,Seguridad,45,0.35,Alto,4410,0.15495493205167782,4.119888777372204
+ExtremeTechCR,Backup y Recuperación,Servicios,200,0.55,Medio,12800,0.14121399684340719,4.42814076911441
+ExtremeTechCR,Monitor 4K Dell UltraSharp,Hardware,800,0.18,Bajo,80000,0.12649239825343256,4.5865847086454306
+Faith Technology,Desarrollo App Móvil,Software,15000,0.45,Alto,330000,0.36498510168408016,4.544246030870224
+Faith Technology,Sistema E-commerce,Software,8000,0.5,Alto,736000,0.16626289824631987,4.759108429802667
+Faith Technology,Migración a Cloud AWS,Servicios,5000,0.4,Medio,395000,0.2908220544613848,4.308333202031933
+Faith Technology,Marketing Digital,Servicios,2000,0.35,Alto,144000,0.20772345640553724,4.192820372820809
+Faith Technology,Sistema CRM Personalizado,Software,12000,0.48,Medio,948000,0.1805095587111947,4.396141528089016
+Faith Technology,Automatización de Procesos,Software,10000,0.42,Medio,660000,0.19334116337694301,4.312848486058592
+Faith Technology,Consultoría Digital,Servicios,150,0.65,Bajo,10350,0.31563057108849546,4.249368860871528
+Faith Technology,Integración de APIs,Servicios,3000,0.38,Medio,75000,0.2019854157170472,4.454160262255993
+Faith Technology,Análisis de Datos,Servicios,4000,0.45,Alto,328000,0.3605711936487496,4.359803306695812
+Faith Technology,Soporte Técnico 24/7,Servicios,500,0.3,Alto,46500,0.3737068376069122,4.478319983048868
